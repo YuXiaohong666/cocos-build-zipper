@@ -1,0 +1,31 @@
+{
+  "name": "cocos-build-zipper",
+  "version": "1.0.0",
+  "description": "A Cocos Creator 2.4.x editor extension for packaging build output into a zip archive.",
+  "author": "yuhong",
+  "license": "MIT",
+  "keywords": [
+    "cocos-creator",
+    "cocoscreator",
+    "cocos-creator-extension",
+    "cocos2d",
+    "build-tools",
+    "zip"
+  ],
+  "files": [
+    "main.js",
+    "zip.js",
+    "i18n",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "main.js",
+  "main-menu": {
+    "i18n:MAIN_MENU.package.title/i18n:cocos-build-zipper.name/i18n:cocos-build-zipper.packageLatest": {
+      "message": "cocos-build-zipper:package-latest"
+    },
+    "i18n:MAIN_MENU.package.title/i18n:cocos-build-zipper.name/i18n:cocos-build-zipper.toggleAutoZip": {
+      "message": "cocos-build-zipper:toggle-auto-zip"
+    }
+  }
+}

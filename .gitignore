@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Cocos Creator local data
+local/
+temp/
+library/
+build/
+build-zips/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies
+node_modules/
+
+# Editor
+.idea/
+.vscode/
